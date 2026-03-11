@@ -25,7 +25,7 @@ public class Mazo {
         pilaNoRepartidas.clear();
 
         for (Figura figura : Figura.values()) {
-            for (int valor = 1; valor <= 13; valor++) {
+            for (Integer valor = 1; valor <= 13; valor++) {
                 cartas.add(new Carta(valor, figura));
             }
         }

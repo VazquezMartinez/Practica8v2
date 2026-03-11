@@ -43,5 +43,9 @@ public class Juego {
 
         System.out.println("=== ESTADO FINAL DEL MAZO ===");
         System.out.println("Cartas restantes en el mazo: " + mazo.cartasRestantes());
+
+        Carta carta1 = new Carta(1, Figura.CORAZONES);
+
+        Visualizar.carta(carta1, new Posicion(20,40));
     }
 }

@@ -11,7 +11,7 @@ public class Carta {
     private int valor;
     private Figura tipo;
 
-    public Carta(int valor, Figura tipo) {
+    public Carta(Integer valor, Figura tipo) {
         this.valor = valor;
         this.tipo = tipo;
     }
