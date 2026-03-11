@@ -1,8 +1,5 @@
 package practica5;
 
-import java.awt.Color;
-import java.awt.Graphics;
-
 public class Visualizar {
 
     public static void carta(Carta c, Posicion p){
@@ -13,14 +10,15 @@ public class Visualizar {
         carta.moveVertical(p.getY());
         carta.makeVisible();
 
-        Canvas canvas = Canvas.getCanvas();
+        if(c.getValor() == 1){
 
-        Graphics g = canvas.getGraphics();
+            Square linea = new Square();
+            linea.changeSize(20);
+            linea.moveHorizontal(p.getX()+40);
+            linea.moveVertical(p.getY()+30);
+            linea.makeVisible();
+        }
 
-        g.setColor(Color.BLACK);
-
-        g.drawString(String.valueOf(c.getValor()), 
-                     p.getX() + 40, 
-                     p.getY() + 50);
+        System.out.println(c);
     }
 }
