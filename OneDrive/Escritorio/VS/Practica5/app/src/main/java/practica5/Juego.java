@@ -46,6 +46,6 @@ public class Juego {
 
         Carta carta1 = new Carta(1, Figura.CORAZONES);
 
-        Visualizar.carta(carta1, new Posicion(20,40));
+        Visualizar.carta(carta1, new Posicion (50,50));
     }
 }

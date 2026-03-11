@@ -1,14 +1,26 @@
 package practica5;
 
+import java.awt.Color;
+import java.awt.Graphics;
+
 public class Visualizar {
 
-    public static void carta(Carta c, Posicion p) {
+    public static void carta(Carta c, Posicion p){
 
-        System.out.println("Mostrando carta en:");
-        System.out.println("X: " + p.getX());
-        System.out.println("Y: " + p.getY());
+        Square carta = new Square();
+        carta.changeSize(100);
+        carta.moveHorizontal(p.getX());
+        carta.moveVertical(p.getY());
+        carta.makeVisible();
 
-        System.out.println("Carta: " + c);
+        Canvas canvas = Canvas.getCanvas();
+
+        Graphics g = canvas.getGraphics();
+
+        g.setColor(Color.BLACK);
+
+        g.drawString(String.valueOf(c.getValor()), 
+                     p.getX() + 40, 
+                     p.getY() + 50);
     }
-
 }
